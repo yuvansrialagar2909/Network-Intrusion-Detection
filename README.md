@@ -58,3 +58,14 @@ Cybersecurity | Machine Learning | Network Security
 
 ## 📌 Conclusion
 This project demonstrates how Machine Learning can be used to detect network intrusions and help improve cybersecurity.
+## 📂 Dataset
+
+This project uses the UNSW-NB15 dataset.
+
+The training dataset is larger than GitHub's web upload limit, so it is not included in this repository.
+
+**Download Dataset:**
+
+[UNSW-NB15 Official Dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset)
+
+Download the training and testing datasets and place them in the `dataset` folder before running the application.
