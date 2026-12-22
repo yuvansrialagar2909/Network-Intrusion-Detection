@@ -49,6 +49,9 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+## Application Preview
+
+![Network Intrusion Detection](screenshot.png)
 
 ## 👨‍💻 Project Domain
 Cybersecurity | Machine Learning | Network Security
